@@ -1,0 +1,93 @@
+:root {
+  /* =========================
+     COLORS
+  ========================= */
+
+  --color-primary: #111827;
+  --color-primary-hover: #1f2937;
+
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  --color-text: #111827;
+  --color-text-secondary: #6b7280;
+  --color-text-muted: #9ca3af;
+
+  --color-border: #e5e7eb;
+  --color-border-light: #f0f0f0;
+
+  --color-background: #ffffff;
+  --color-background-secondary: #f8f9fa;
+
+  --color-success: #16a34a;
+  --color-danger: #dc2626;
+  --color-warning: #f59e0b;
+
+
+  /* =========================
+     TYPOGRAPHY
+  ========================= */
+
+  --font-family:
+    Inter,
+    Arial,
+    Helvetica,
+    sans-serif;
+
+  --font-xs: 10px;
+  --font-sm: 12px;
+  --font-md: 14px;
+  --font-lg: 16px;
+  --font-xl: 20px;
+  --font-2xl: 28px;
+  --font-3xl: 40px;
+  --font-4xl: 48px;
+
+
+  /* =========================
+     SPACING
+  ========================= */
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+
+  /* =========================
+     BORDER RADIUS
+  ========================= */
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --radius-xl: 14px;
+
+
+  /* =========================
+     LAYOUT
+  ========================= */
+
+  --container-width: 1330px;
+
+  --navbar-height: 58px;
+
+  --announcement-height: 36px;
+
+
+  /* =========================
+     SHADOWS
+  ========================= */
+
+  --shadow-sm:
+    0 1px 3px rgba(0, 0, 0, 0.06);
+
+  --shadow-md:
+    0 4px 12px rgba(0, 0, 0, 0.08);
+}
